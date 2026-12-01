@@ -162,7 +162,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Onboard Hora and turn off the automatic summary; then build the agent register for your area.",
-      "fonte": "Lab materials: <a href=\"https://linnoff88-dev.github.io/ inventory</a> and <a href=\"https://linnoff88-dev.github.io/ service summary (F10)</a>.",
+      "fonte": "Lab materials: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/ inventory</a> and <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/ service summary (F10)</a>.",
       "exercicios": [
         {
           "id": "e1",
@@ -259,17 +259,17 @@
       "links": [
         {
           "t": "Horizonte Lab: IT inventory (fictional study company)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/
           "icone": "lista"
         },
         {
           "t": "G4 · Resources: shadow AI and minimum access",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/
           "icone": "cadeado"
         },
         {
           "t": "G3 · Agents: the digital role",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/
           "icone": "usuario"
         }
       ]

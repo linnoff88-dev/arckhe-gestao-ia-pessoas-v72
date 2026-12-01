@@ -168,7 +168,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Write the values for Patrícia's team and Hora's version; then those for your own team, with them.",
-      "fonte": "Pieces: <a href=\"https://linnoff88-dev.github.io/ agent (c-201 and c-202)</a> and the <a href=\"https://github.com/linnoff88-dev/constituicao-agentes\">9-section constitution template</a>.",
+      "fonte": "Pieces: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/ agent (c-201 and c-202)</a> and the <a href=\"https://github.com/linnoff88-dev/constituicao-agentes\">9-section constitution template</a>.",
       "exercicios": [
         {
           "id": "e1",
@@ -265,17 +265,17 @@
       "links": [
         {
           "t": "Agent Constitution: a template with 9 sections and 8 test cases",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/
           "icone": "escudo"
         },
         {
           "t": "Companies of 2027 Course: from the Anthropic case to your agent's constitution",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/
           "icone": "camadas"
         },
         {
           "t": "G3 · Agents: the agent constitution",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/
           "icone": "arquivo"
         }
       ]

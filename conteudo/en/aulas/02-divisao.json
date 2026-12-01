@@ -151,7 +151,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Split the work of Patrícia's team; then your own team's, together with them.",
-      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/arckhe-/pecas/agente-whatsapp/\">WhatsApp agent (Hora)</a> and <a href=\"https://linnoff88-dev.github.io/arckhe-/inventario.html\">internal survey</a>.",
+      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/arckhe-/pecas/agente-whatsapp/\">WhatsApp agent (Hora)</a> and <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/arckhe-/inventario.html\">internal survey</a>.",
       "exercicios": [
         {
           "id": "e1",
@@ -253,12 +253,12 @@
         },
         {
           "t": "G2 · Processes: a process is not sacred",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/arckhe-/",
           "icone": "camadas"
         },
         {
           "t": "G3 · Agents: the authority limit for each action",
-          "href": "https://linnoff88-dev.github.io/arckhe-/",
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-pessoas-v72/arckhe-/",
           "icone": "escudo"
         }
       ]
