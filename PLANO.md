@@ -1,6 +1,6 @@
 # PLANO — G1 · Pessoas: liderar a equipe híbrida (v7.2)
 
-Curso G1 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ.pro/gestao-ia/). Contrato: tabela G1 de `~/projetos/ia-2027/estrategia/CURRICULO-GESTAO-IA-2027.md`. Padrêo aprovado: piloto G3 `~/projetos/gestao-ia-agentes-v72` e G4 `~/projetos/gestao-ia-recursos-v72` (estrutura de aula, política fictícia, tom). Objeto de gestêo da §06 da área: **pessoas e o que fica com elas**. Bloco 4 da rubrica final (G5): "Pessoas: o que fica com elas, conversa, formaçêo".
+Curso G1 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ AI/gestao-ia/). Contrato: tabela G1 de `~/projetos/ia-2027/estrategia/CURRICULO-GESTAO-IA-2027.md`. Padrêo aprovado: piloto G3 `~/projetos/gestao-ia-agentes-v72` e G4 `~/projetos/gestao-ia-recursos-v72` (estrutura de aula, política fictícia, tom). Objeto de gestêo da §06 da área: **pessoas e o que fica com elas**. Bloco 4 da rubrica final (G5): "Pessoas: o que fica com elas, conversa, formaçêo".
 
 **Aluno:** gestor de área, dono de PME, líder de operações ou de RH. Nêo programa: lidera gente que passou a trabalhar com agentes.
 **Eixo com menos material pronto:** o que é método ou opiniêo do ARCKHÉ aparece como **recomendaçêo ARCKHÉ** (na legenda do diagrama ou no texto), nunca como dado. Fato de mercado: no máximo um por aula, com data, fonte e tipo; o painel completo só na aula 8.
@@ -38,7 +38,7 @@ Curso G1 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ.pro
 | 7 | `rh` | RH de pessoas e agentes | organizar a entrada, o acompanhamento e a saída de um agente como se faz com gente: dono, acessos, registro e quem assume o trabalho | ciclo: admissêo → experiência → acompanhamento → mudança de funçêo → desligamento (volta) | e1 admissêo da Hora (retroativa) + desligamento do resumo automático (F10) com quem assume; e2 registro dos agentes da sua área + 1 checklist | Deloitte Tech Trends 2026: onboarding de agentes e treinar supervisores (Forrester vai para o painel da aula 8) |
 | 8 | `plano` | Projeto: o plano de pessoas + O que mudou | entregar o plano de pessoas da área em uma página e aprová-lo pela rubrica, lido por quem será afetado e assinado por quem responde | 5 blocos + rubrica → aprovado ou volta | e1 plano da Horizonte (≥ 75 + 5 obrigatórios); e2 o seu; e3 plano datado | "O que mudou" (out/2026), `mapa` (4 degraus) + `gerador` |
 
-Rodapé da aula 8 = seçêo `texto` "Certificaçêo": "Certificaçêo ARCKHÉ de qualificaçêo 'Gestor de IA', em breve no cert.ARCKHÉ.pro. Nêo é certificaçêo profissional regulada."
+Rodapé da aula 8 = seçêo `texto` "Certificaçêo": "Certificaçêo ARCKHÉ de qualificaçêo 'Gestor de IA', em breve no cert.ARCKHÉ AI. Nêo é certificaçêo profissional regulada."
 
 ## A simconversa da aula 3 — "a Hora vai tomar o meu lugar?"
 
